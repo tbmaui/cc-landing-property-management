@@ -1835,10 +1835,10 @@
 @media (max-width: 900px) {
 	/* On a phone there is no room for a sideways fade, so the photograph becomes
 	   a band along the bottom of the hero and the copy sits above it on plain
-	   light ground. */
+	   light ground. The band fades in at its top and out at its bottom. */
 	#cc-html-cc-landing-property-management .cc-hero-ledger--photo .cc-hero-ledger__photo { inset: auto 0 0 0; height: clamp(220px, 42vh, 380px); }
 	#cc-html-cc-landing-property-management .cc-hero-ledger--photo .cc-hero-ledger__photo img { object-position: 68% 42%; }
-	#cc-html-cc-landing-property-management .cc-hero-ledger--photo::after { inset: auto 0 0 0; height: clamp(220px, 42vh, 380px); background: linear-gradient(180deg, #EEF0EF 0%, rgba(238, 240, 239, .35) 45%, rgba(238, 240, 239, 0) 100%); }
+	#cc-html-cc-landing-property-management .cc-hero-ledger--photo::after { inset: auto 0 0 0; height: clamp(220px, 42vh, 380px); background: linear-gradient(180deg, #EEF0EF 0%, rgba(238, 240, 239, .3) 42%, rgba(238, 240, 239, .45) 78%, #EEF0EF 100%); }
 	#cc-html-cc-landing-property-management .cc-hero-ledger--photo .cc-hero-ledger__inner { min-height: 0; align-items: start; padding-block: clamp(48px, 8vw, 96px) clamp(200px, 38vh, 340px); }
 }
 /* Trust strip. */
