@@ -7,3 +7,5 @@ Use tab-indented WordPress PHP, prefixed snake_case helpers, escaped dynamic out
 Do not commit credentials, node_modules, generated previews, screenshots, archives or environment files. Do not overwrite existing WordPress pages automatically. Shared theme files are versioned snapshots: coordinate updates with the parent theme and the sibling page repositories. Preserve original source exports for provenance. Follow WRITING-STYLE.md for copy changes.
 
 The html/ directory is an intentional delivery format requested by the user and must be tracked. Rebuild it with tools/export_html.py after changing its WordPress source; generated scratch previews remain under ignored build/.
+
+Keep industry-page presentation repairs scoped under `.cc-starter-page--industry` and mirrored across sibling snapshots, then regenerate the HTML exports; this preserves host chrome and keeps both delivery formats consistent.

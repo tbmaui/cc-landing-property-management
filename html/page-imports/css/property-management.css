@@ -1832,15 +1832,13 @@
 }
 #cc-html-cc-landing-property-management .cc-hero-ledger--photo .cc-hero-ledger__inner { z-index: 2; grid-template-columns: minmax(0, 1fr); min-height: min(78vh, 760px); padding-block: clamp(72px, 9vw, 140px); }
 #cc-html-cc-landing-property-management .cc-hero-ledger--photo .cc-hero-ledger__copy { max-width: 640px; }
-@media (max-width: 900px) {
-	/* On a phone there is no room for a sideways fade, so the photograph becomes
+@media (max-width: 900px) {/* On a phone there is no room for a sideways fade, so the photograph becomes
 	   a band along the bottom of the hero and the copy sits above it on plain
 	   light ground. The band fades in at its top and out at its bottom. */
-	#cc-html-cc-landing-property-management .cc-hero-ledger--photo .cc-hero-ledger__photo { inset: auto 0 0 0; height: clamp(220px, 42vh, 380px); }
-	#cc-html-cc-landing-property-management .cc-hero-ledger--photo .cc-hero-ledger__photo img { object-position: 68% 42%; }
-	#cc-html-cc-landing-property-management .cc-hero-ledger--photo::after { inset: auto 0 0 0; height: clamp(220px, 42vh, 380px); background: linear-gradient(180deg, #EEF0EF 0%, rgba(238, 240, 239, .3) 42%, rgba(238, 240, 239, .45) 78%, #EEF0EF 100%); }
-	#cc-html-cc-landing-property-management .cc-hero-ledger--photo .cc-hero-ledger__inner { min-height: 0; align-items: start; padding-block: clamp(48px, 8vw, 96px) clamp(200px, 38vh, 340px); }
-}
+#cc-html-cc-landing-property-management .cc-hero-ledger--photo .cc-hero-ledger__photo { inset: auto 0 0 0; height: clamp(220px, 42vh, 380px); }
+#cc-html-cc-landing-property-management .cc-hero-ledger--photo .cc-hero-ledger__photo img { object-position: 68% 42%; }
+#cc-html-cc-landing-property-management .cc-hero-ledger--photo::after { inset: auto 0 0 0; height: clamp(220px, 42vh, 380px); background: linear-gradient(180deg, #EEF0EF 0%, rgba(238, 240, 239, .3) 42%, rgba(238, 240, 239, .45) 78%, #EEF0EF 100%); }
+#cc-html-cc-landing-property-management .cc-hero-ledger--photo .cc-hero-ledger__inner { min-height: 0; align-items: start; padding-block: clamp(48px, 8vw, 96px) clamp(200px, 38vh, 340px); }}
 /* Trust strip. */
 #cc-html-cc-landing-property-management .cc-ind-trust { background: var(--wp--preset--color--cc-tint); padding: 24px var(--cc-gutter); border-block: 1px solid var(--cc-hairline); }
 #cc-html-cc-landing-property-management .cc-ind-trust__list { max-width: var(--cc-max); margin-inline: auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 40px; }
@@ -2027,5 +2025,57 @@
 #cc-html-cc-landing-property-management { --wp--preset--font-family--cormorant: "CC HTML property-management Old Standard TT", serif; --wp--preset--font-family--helvetica: "CC HTML property-management Montserrat", sans-serif; }
 #cc-html-cc-landing-property-management .has-cormorant-font-family { font-family: "CC HTML property-management Old Standard TT", serif !important; }
 #cc-html-cc-landing-property-management .has-helvetica-font-family { font-family: "CC HTML property-management Montserrat", sans-serif !important; }
+/* Industry-page polish. Scope repairs to these pages; host chrome and other
+   shared theme starters retain their existing layout and typography. */
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-container { padding-inline: 0; }
+#cc-html-cc-landing-property-management .cc-starter-page--industry :is(h1, h2, h3, p, summary, a, button, label, small) { letter-spacing: 0; }
+#cc-html-cc-landing-property-management .cc-starter-page--industry :is(h1, h2, h3) { text-wrap: balance; }
+#cc-html-cc-landing-property-management .cc-starter-page--industry :is(.cc-grid, .cc-ind-features__grid, .cc-ind-tiles, .cc-ind-plans) > * { min-width: 0; }
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-hero-ledger--photo .cc-hero-ledger__inner {
+ min-height: min(72svh, 680px); padding-block: 64px;
+}
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-hero-ledger h1.wp-block-heading.has-h-1-font-size { font-size: 54px !important; line-height: 1.08; }
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-hero-ledger .cc-lead { margin-top: 24px; font-size: 17px; line-height: 1.65; }
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-hero-ledger__actions { margin-top: 28px; }
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-hero-ledger__trust { margin-top: 20px; }
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-ind-trust__list {
+ display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 32px;
+}
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-ind-trust__list p { margin: 0; }
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-ind-plan__price small { display: block; margin: 8px 0 0; line-height: 1.5; }
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-ind-plan__price { margin-block: 8px; }
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-ind-plan-note a {
+ color: var(--wp--preset--color--cc-orange-ada); text-decoration: underline; text-underline-offset: 3px;
+}
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-ind-plan-note a:hover { color: var(--wp--preset--color--cc-dark); }
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-btn > .wp-block-button__link { line-height: 1.4; min-height: 48px; }
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-ind-team .cc-tile__meta { color: var(--wp--preset--color--white); }
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-form label > span { color: var(--wp--preset--color--cc-muted); line-height: 1.5; }
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-form :is(input, select, textarea) { font-size: 16px; min-height: 48px; }
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-form textarea { resize: vertical; }
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-form button[type="submit"] {
+ min-height: 48px; line-height: 1.4; background: var(--cc-btn-fill);
+ border-color: var(--cc-btn-fill); color: var(--wp--preset--color--white);
+}
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-form button[type="submit"]:hover { background: var(--cc-btn-fill-hover); border-color: var(--cc-btn-fill-hover); }
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-form button[type="submit"]:disabled { cursor: wait; opacity: .7; }
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-quote__author > span:last-child { min-width: 0; }
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-quote__avatar { flex-shrink: 0; }
+@media (max-width: 1100px) and (min-width: 783px) {#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-ind-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }}
+@media (max-width: 900px) {#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-hero-ledger--photo .cc-hero-ledger__inner {
+  min-height: 0; padding-top: 48px; padding-bottom: calc(clamp(220px, 42vh, 380px) + 24px);
+ }
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-hero-ledger h1.wp-block-heading.has-h-1-font-size { font-size: 42px !important; }}
+@media (max-width: 782px) {#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-ind-trust__list { grid-template-columns: minmax(0, 1fr); }
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-ind-tiles { grid-template-columns: minmax(0, 1fr); }
+#cc-html-cc-landing-property-management .cc-starter-page--industry :is(.cc-card, .cc-tile, .cc-step, .cc-ind-plan, .cc-quote) { padding: 28px 24px; }
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-ind-callout { padding: 28px 24px; }
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-ind-plan-cta .wp-block-buttons,
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-ind-plan-cta .wp-block-button { width: 100%; }
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-ind-plan-cta .wp-block-button__link { display: block; text-align: center; padding-inline: 20px; }}
+@media (max-width: 600px) {#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-hero-ledger h1.wp-block-heading.has-h-1-font-size { font-size: 38px !important; }
+#cc-html-cc-landing-property-management .cc-starter-page--industry h2.wp-block-heading.has-h-2-font-size { font-size: 34px !important; }
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-hero-ledger .cc-lead { font-size: 16px; }
+#cc-html-cc-landing-property-management .cc-starter-page--industry .cc-btn > .wp-block-button__link { padding-inline: 20px; }}
 #cc-html-cc-landing-property-management { display:block; margin:0; }
 #cc-html-cc-landing-property-management [hidden] { display:none !important; }
