@@ -162,7 +162,12 @@ function cc_modern_render_industry_page( array $d ) {
 
 	/* ---- Hero ---------------------------------------------------------- */
 	$h    = $d['hero'];
-	$out .= cc_modern_ind_open( 'cc-hero-ledger', 'section', $lock );
+	$has_photo = ! empty( $h['photo'] );
+	$out .= cc_modern_ind_open( $has_photo ? 'cc-hero-ledger cc-hero-ledger--photo' : 'cc-hero-ledger', 'section', $lock );
+	if ( $has_photo ) {
+		$out .= '<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"cc-hero-ledger__photo"} -->' . "\n"
+			. '<figure class="wp-block-image size-full cc-hero-ledger__photo"><img src="' . esc_url( get_template_directory_uri() . '/assets/images/' . $h['photo'] ) . '" alt="' . esc_attr( isset( $h['photo_alt'] ) ? $h['photo_alt'] : '' ) . '" fetchpriority="high"/></figure>' . "\n<!-- /wp:image -->\n";
+	}
 	$out .= cc_modern_ind_open( 'cc-hero-ledger__inner' );
 	$out .= cc_modern_ind_open( 'cc-hero-ledger__copy' );
 	$out .= cc_modern_ind_p( $h['eyebrow'], 'cc-eyebrow' );
@@ -174,8 +179,10 @@ function cc_modern_render_industry_page( array $d ) {
 	$out .= cc_modern_ind_close();
 	$out .= cc_modern_ind_p( $h['trust'], 'cc-hero-ledger__trust' );
 	$out .= cc_modern_ind_close();
-	$out .= '<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"cc-hero-ledger__art"} -->' . "\n"
-		. '<figure class="wp-block-image size-full cc-hero-ledger__art"><img src="' . esc_url( get_template_directory_uri() . '/assets/images/' . $h['image'] ) . '" alt="' . esc_attr( $h['alt'] ) . '"/></figure>' . "\n<!-- /wp:image -->\n";
+	if ( ! $has_photo ) {
+		$out .= '<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"cc-hero-ledger__art"} -->' . "\n"
+			. '<figure class="wp-block-image size-full cc-hero-ledger__art"><img src="' . esc_url( get_template_directory_uri() . '/assets/images/' . $h['image'] ) . '" alt="' . esc_attr( $h['alt'] ) . '"/></figure>' . "\n<!-- /wp:image -->\n";
+	}
 	$out .= cc_modern_ind_close();
 	$out .= cc_modern_ind_close( 'section' );
 
