@@ -1900,6 +1900,25 @@ a.cc-card:hover { border-color: var(--wp--preset--color--cc-sage); transform: tr
 	.cc-hero-ledger__actions .wp-block-button__link { display: block; text-align: center; }
 }
 
+/* Photo variant of the ledger hero: full-width photograph with its subject on
+   the right, under a light gray wash that is strongest behind the copy on the
+   left and fades out toward the right. Opt-in per page with hero['photo']. */
+.cc-hero-ledger--photo { background: #EEF0EF; }
+.cc-hero-ledger--photo::before { display: none; }
+.cc-hero-ledger--photo .cc-hero-ledger__photo { position: absolute; inset: 0; margin: 0; z-index: 0; }
+.cc-hero-ledger--photo .cc-hero-ledger__photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 70% 40%; }
+.cc-hero-ledger--photo::after {
+	content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+	background: linear-gradient(90deg, rgba(240, 242, 241, .97) 0%, rgba(240, 242, 241, .94) 36%, rgba(240, 242, 241, .7) 50%, rgba(240, 242, 241, .2) 70%, rgba(240, 242, 241, 0) 88%);
+}
+.cc-hero-ledger--photo .cc-hero-ledger__inner { z-index: 2; grid-template-columns: minmax(0, 1fr); min-height: min(78vh, 760px); padding-block: clamp(72px, 9vw, 140px); }
+.cc-hero-ledger--photo .cc-hero-ledger__copy { max-width: 640px; }
+@media (max-width: 900px) {
+	.cc-hero-ledger--photo .cc-hero-ledger__inner { min-height: 0; }
+	.cc-hero-ledger--photo .cc-hero-ledger__photo img { object-position: 72% 40%; }
+	.cc-hero-ledger--photo::after { background: linear-gradient(90deg, rgba(240, 242, 241, .96) 0%, rgba(240, 242, 241, .88) 55%, rgba(240, 242, 241, .55) 100%); }
+}
+
 /* Trust strip. */
 .cc-ind-trust { background: var(--wp--preset--color--cc-tint); padding: 24px var(--cc-gutter); border-block: 1px solid var(--cc-hairline); }
 .cc-ind-trust__list { max-width: var(--cc-max); margin-inline: auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 40px; }
