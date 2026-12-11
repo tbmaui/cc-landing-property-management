@@ -5,7 +5,7 @@
  * Categories: cc-page-starters
  * Block Types: core/post-content
  * Post Types: page
- * Description: Property management and real estate landing page with an illustrated ledger hero, per-property features, owner reporting, plan fit, client stories, FAQ and consultation form.
+ * Description: Property management and real estate landing page with a photographic hero, per-property features, owner reporting, plan fit, client stories, FAQ and consultation form.
  * Keywords: property management, real estate, landlords, industry, landing page, full page
  * Viewport Width: 1400
  *
@@ -21,6 +21,8 @@ $cc_industry = array(
 		'trust'   => __( 'For property managers, landlords, real estate investors and firms, from a handful of doors to a multi-state portfolio.', 'cc-modern' ),
 		'image'   => 'industry-property-management.svg',
 		'alt'     => '',
+		'photo'     => 'industry-property-management-office.jpg',
+		'photo_alt' => __( 'A property manager reviewing rent records on a laptop in an office overlooking an apartment courtyard', 'cc-modern' ),
 	),
 	'trust'    => array(
 		__( 'Trusted by property managers, landlords and real estate firms nationwide', 'cc-modern' ),
