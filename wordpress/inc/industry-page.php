@@ -166,7 +166,7 @@ function cc_modern_render_industry_page( array $d ) {
 	$out .= cc_modern_ind_open( $has_photo ? 'cc-hero-ledger cc-hero-ledger--photo' : 'cc-hero-ledger', 'section', $lock );
 	if ( $has_photo ) {
 		$out .= '<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"cc-hero-ledger__photo"} -->' . "\n"
-			. '<figure class="wp-block-image size-full cc-hero-ledger__photo"><img src="' . esc_url( get_template_directory_uri() . '/assets/images/' . $h['photo'] ) . '" alt="' . esc_attr( isset( $h['photo_alt'] ) ? $h['photo_alt'] : '' ) . '" fetchpriority="high"/></figure>' . "\n<!-- /wp:image -->\n";
+			. '<figure class="wp-block-image size-full cc-hero-ledger__photo"><img src="' . esc_url( get_template_directory_uri() . '/assets/images/' . $h['photo'] ) . '" alt="' . esc_attr( isset( $h['photo_alt'] ) ? $h['photo_alt'] : '' ) . '"/></figure>' . "\n<!-- /wp:image -->\n";
 	}
 	$out .= cc_modern_ind_open( 'cc-hero-ledger__inner' );
 	$out .= cc_modern_ind_open( 'cc-hero-ledger__copy' );
