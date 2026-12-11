@@ -73,7 +73,7 @@ $cc_industry = array(
 				'tag'   => __( 'Cash flow predictable', 'cc-modern' ),
 				'icon'  => 'cash',
 				'title' => __( 'Cost allocation and budget versus actual', 'cc-modern' ),
-				'copy'  => __( "Maintenance, repair and other expenses allocated by property or unit, with budget versus actual dashboards that show what's coming.", 'cc-modern' ),
+				'copy'  => __( "Maintenance, repair and other expenses allocated by property or unit, with budget versus actual reports that show what's coming.", 'cc-modern' ),
 			),
 		),
 	),
